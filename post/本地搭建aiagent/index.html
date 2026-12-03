@@ -171,7 +171,7 @@ cmake --build build --config Release -j $(sysctl -n hw.ncpu)
 </code></pre>
 <p>经过多次比较模型的效果，这里使用的是<code>gemma4 26b</code>的模型，大家根据自己的需求选择，模型可以在<a href="https://llama.app/models">官网</a>挑选。</p>
 <h3 id="15-后台启动">1.5 后台启动</h3>
-<pre><code class="language-shell">llama-server -m &quot;&lt;模型下载目录&gt;/gemma-4-26B-A4B-it-Q4_0.gguf&quot; --host 0.0.0.0 --port 8081  -ngl 999 &gt; ./build/logs/server.log 2&gt;&amp;1 &amp;
+<pre><code class="language-shell">./build/bin/llama-server -m &quot;&lt;模型下载目录&gt;/gemma-4-26B-A4B-it-Q4_0.gguf&quot; --host 0.0.0.0 --port 8081  -ngl 999 &gt; ./build/logs/server.log 2&gt;&amp;1 &amp;
 </code></pre>
 <h2 id="2-opencode-cli安装">2. OpenCode CLI安装</h2>
 <p>opencode本身自带一些预置的云端免费模型，如果大家对数据安全不敏感的话也可以直接使用。本篇中介绍的方式将是使用本地的gemma模型。</p>
@@ -181,7 +181,7 @@ cmake --build build --config Release -j $(sysctl -n hw.ncpu)
 <p>使用<code>opencode --version</code>验证是否可用。</p>
 <h3 id="22-配置模型">2.2 配置模型</h3>
 <p>编辑<code>~/.config/opencode/opencode.json</code>文件</p>
-<pre><code class="language-shell">cat &gt; config.json &lt;&lt;'EOF'
+<pre><code class="language-shell">cat &gt; ~/.config/opencode/opencode.json &lt;&lt;'EOF'
 {
   &quot;$schema&quot;: &quot;https://opencode.ai/config.json&quot;,
   &quot;provider&quot;: {
