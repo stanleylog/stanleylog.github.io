@@ -6,10 +6,19 @@
     <description>Recent content in Posts on 冷泉说 - StanleyLog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:51:42 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:53:43 +0800</lastBuildDate>
     
 	<atom:link href="https://stanleylog.com/post/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>本地搭建AI Agent</title>
+      <link>https://stanleylog.com/post/%E6%9C%AC%E5%9C%B0%E6%90%AD%E5%BB%BAaiagent/</link>
+      <pubDate>Thu, 03 Dec 2026 09:53:43 +0800</pubDate>
+      
+      <guid>https://stanleylog.com/post/%E6%9C%AC%E5%9C%B0%E6%90%AD%E5%BB%BAaiagent/</guid>
+      <description>&lt;p&gt;现在的Agent时代大大降低了普通脑力工作者的工作强度，获取知识的速度被提高到了前所未有的高度， 我们可以轻而易举的获取到别人十几年或几十年才能沉淀下来的知识。 所以使用AI的能力是每个现代脑力工作者必须要拥有的能力，然而Token资源被各大厂商视为最大的现金奶牛，除了购买AI积分外，我们还有其他的选择吗？今天我们就介绍一套本地搭建AI Agent的解决方案。&lt;/p&gt;</description>
+    </item>
     
     <item>
       <title>Agent时代</title>
