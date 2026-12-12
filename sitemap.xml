@@ -2,6 +2,104 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
     <url>
+      <loc>https://stanleylog.com/categories/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/post/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/tags/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/post/%E4%B8%80%E6%AC%BE%E7%90%86%E6%83%B3%E7%9A%84%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%E5%99%A8/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/categories/%E4%B8%AA%E4%BA%BA%E5%88%86%E4%BA%AB/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
+      <loc>https://stanleylog.com/tags/%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%E5%99%A8/</loc>
+      
+      <lastmod>2026-12-12T08:03:00+08:00</lastmod>
+      
+      
+      <changefreq>weekly</changefreq>
+      
+      
+      <priority>0.5</priority>
+      
+      
+    </url>
+  
+    <url>
       <loc>https://stanleylog.com/tags/agent/</loc>
       
       <lastmod>2026-12-03T09:53:43+08:00</lastmod>
@@ -17,62 +115,6 @@
   
     <url>
       <loc>https://stanleylog.com/tags/ai/</loc>
-      
-      <lastmod>2026-12-03T09:53:43+08:00</lastmod>
-      
-      
-      <changefreq>weekly</changefreq>
-      
-      
-      <priority>0.5</priority>
-      
-      
-    </url>
-  
-    <url>
-      <loc>https://stanleylog.com/categories/</loc>
-      
-      <lastmod>2026-12-03T09:53:43+08:00</lastmod>
-      
-      
-      <changefreq>weekly</changefreq>
-      
-      
-      <priority>0.5</priority>
-      
-      
-    </url>
-  
-    <url>
-      <loc>https://stanleylog.com/post/</loc>
-      
-      <lastmod>2026-12-03T09:53:43+08:00</lastmod>
-      
-      
-      <changefreq>weekly</changefreq>
-      
-      
-      <priority>0.5</priority>
-      
-      
-    </url>
-  
-    <url>
-      <loc>https://stanleylog.com/tags/</loc>
-      
-      <lastmod>2026-12-03T09:53:43+08:00</lastmod>
-      
-      
-      <changefreq>weekly</changefreq>
-      
-      
-      <priority>0.5</priority>
-      
-      
-    </url>
-  
-    <url>
-      <loc>https://stanleylog.com/</loc>
       
       <lastmod>2026-12-03T09:53:43+08:00</lastmod>
       
@@ -227,20 +269,6 @@
   
     <url>
       <loc>https://stanleylog.com/tags/software/</loc>
-      
-      <lastmod>2026-11-19T10:55:33+08:00</lastmod>
-      
-      
-      <changefreq>weekly</changefreq>
-      
-      
-      <priority>0.5</priority>
-      
-      
-    </url>
-  
-    <url>
-      <loc>https://stanleylog.com/categories/%E4%B8%AA%E4%BA%BA%E5%88%86%E4%BA%AB/</loc>
       
       <lastmod>2026-11-19T10:55:33+08:00</lastmod>
       
